@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 // URL complète de votre API
-const API_BASE_URL = 'http://localhost:3000/api';
+const API_BASE_URL = 'https://todo-api-yubz.onrender.com/api';
 
 const api = axios.create({
   baseURL: API_BASE_URL,
